@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T15:04:54.570817+00:00",
-  "clpBuy": 1039.833,
-  "clpSell": 1039.482,
-  "bobBuy": 12.108,
-  "bobSell": 12.073,
-  "clpPer1000bob": 86128.8,
-  "bobPer100kClp": 1164.8109,
-  "bcbBuy": 12.09,
-  "bcbSell": 12.09,
-  "bcbDate": "2026-12-07",
+  "updatedAt": "2026-12-08T04:18:22.727792+00:00",
+  "clpBuy": 1051.666,
+  "clpSell": 1045.881,
+  "bobBuy": 12.07,
+  "bobSell": 12.03,
+  "clpPer1000bob": 87420.28,
+  "bobPer100kClp": 1154.051,
+  "bcbBuy": 12.1,
+  "bcbSell": 12.1,
+  "bcbDate": "2026-12-08",
   "ok": true
 }
